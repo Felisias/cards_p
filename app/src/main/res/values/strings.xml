@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Плаг Карты</string>
+    <string name="w_cards_desc">Дисконтные карты</string>
+    <string name="w_pay_desc">Платёжное приложение NFC</string>
+</resources>
